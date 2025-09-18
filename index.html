@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Box — Эвент‑Агентство</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="wrapper">
+
+        <!-- Навигация / Header -->
+        <header class="header">
+            <div class="container">
+                <div class="header__inner">
+                    <div class="logo">QuizBox</div>
+                    <nav class="nav">
+                        <ul class="nav__list">
+                            <li class="nav__item"><a href="#hero">Главная</a></li>
+                            <li class="nav__item"><a href="#about">О нас</a></li>
+                            <li class="nav__item"><a href="#services">Услуги</a></li>
+                            <li class="nav__item"><a href="#portfolio">Портфолио</a></li>
+                            <li class="nav__item"><a href="#contacts">Контакты</a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="hero__overlay"></div>
+            <div class="container hero__content">
+                <h1 class="hero__title">Создаём незабываемые события</h1>
+                <p class="hero__subtitle">Квизы, корпоративы, вечеринки и онлайн‑ивенты</p>
+                <a href="#contacts" class="button">Связаться с нами</a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="container">
+                <h2 class="section-title">О нас</h2>
+                <div class="about__inner">
+                    <div class="about__text">
+                        <p>Мы — команда профессионалов в области организации мероприятий. Мы заботимся обо всех деталях, чтобы ваш праздник, корпоратив или онлайн‑ивент прошёл гладко и ярко.</p>
+                        <p>Опыт, вдохновение и индивидуальный подход — вот что отличает нас. Мы работаем с эмоциями, идеями и желанием сделать каждый момент особенным.</p>
+                    </div>
+                    <div class="about__image">
+                        <img src="OIP.webp" alt="О нас — изображение">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services">
+            <div class="container">
+                <h2 class="section-title">Наши услуги</h2>
+                <ul class="services__list">
+                    <li class="services__item">
+                        <img src="1644988913_46-fikiwiki-com-p-prikolnie-kartinki-pro-korporativ-47.jpg" alt="Корпоративные события">
+                        <h3>Корпоративные события</h3>
+                        <p>Организуем командные встречи, тим‑билдинги, корпоративы с полной логистикой и сценой.</p>
+                    </li>
+                    <li class="services__item">
+                        <img src="R.jpg" alt="Свадебные праздники">
+                        <h3>Свадебные праздники</h3>
+                        <p>Творческий подход, декор, настроение — всё, чтобы ваш день был идеальным.</p>
+                    </li>
+                    <li class="services__item">
+                        <img src="0752877eb9c54c73a86ae36f8cbfa7ac.jpg" alt="Онлайн ивенты & вечеринки">
+                        <h3>Онлайн‑ивенты & вечеринки</h3>
+                        <p>Виртуальные трансляции, игры, викторины, взаимодействие в реальном времени для удалённых команд.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="portfolio">
+            <div class="container">
+                <h2 class="section-title">Наши проекты</h2>
+                <div class="portfolio__grid">
+                    <div class="portfolio__item">
+                        <img src="banket.png" alt="Проект 1">
+                        <div class="portfolio__overlay">
+                            <h3>Свадебный банкет</h3>
+                        </div>
+                    </div>
+                    <div class="portfolio__item">
+                        <img src="409a1f425951a66497ab2548cc971d02.jpg" alt="Проект 2">
+                        <div class="portfolio__overlay">
+                            <h3>Вечеринка на открытом воздухе</h3>
+                        </div>
+                    </div>
+                    <div class="portfolio__item">
+                        <img src="05aaa818-3218-55d6-9a1b-ff5482904585.jpg" alt="Проект 3">
+                        <div class="portfolio__overlay">
+                            <h3>Онлайн‑квиз вечер</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contacts Section -->
+        <section id="contacts" class="contacts">
+            <div class="container">
+                <h2 class="section-title">Контакты</h2>
+                <div class="contacts__inner">
+                    <div class="contacts__form">
+                        <form action="#" method="post">
+                            <label for="name">Имя</label>
+                            <input type="text" id="name" name="name" placeholder="Ваше имя" required>
+
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="Ваш email" required>
+
+                            <label for="message">Сообщение</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Ваше сообщение" required></textarea>
+
+                            <button type="submit" class="button">Отправить</button>
+                        </form>
+                    </div>
+                    <div class="contacts__info">
+                        <p><strong>Email:</strong> info@quizbox.ru</p>
+                        <p><strong>Телефон:</strong> +7 (777) 777‑77‑77</p>
+                        <p><strong>Адрес:</strong> г. Астана, Казахстан</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer__inner">
+                    <div class="footer__logo">QuizBox © 2025</div>
+                    <ul class="socials">
+                        <li><a href="#">VK</a></li>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Telegram</a></li>
+                    </ul>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+</body>
+</html>
